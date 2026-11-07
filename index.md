@@ -62,6 +62,8 @@ This [lecture](https://www.youtube.com/embed/z0dIhG4C3qI?si=Y7PCOq5cbqDEuwPU), p
 &nbsp;
 
 ## Perspectives
+* [Developing Single-Cell Proteomics to Open New Perspectives on Biology](https://doi.org/10.1021/jasms.6c00362), *JASMS (Biemann Medal issue)*, [Biemann Lecture](https://www.youtube.com/embed/z0dIhG4C3qI?si=Y7PCOq5cbqDEuwPU)
+* [Sampling the
 * [Extending the sensitivity, consistency and depth of single-cell proteomics](https://www.nature.com/articles/s41592-023-01786-2), *Nature Methods*
 * [Sampling the proteome by emerging single-molecule and mass spectrometry methods](https://www.nature.com/articles/s41592-023-01802-5), *Nature Methods*
 * [Strategies for increasing the depth and throughput of protein analysis by plexDIA](https://pubs.acs.org/doi/10.1021/acs.jproteome.2c00721), *Journal of Proteome Research*
